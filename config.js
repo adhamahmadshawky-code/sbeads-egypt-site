@@ -7,13 +7,20 @@ const SITE_CONFIG = {
   brandName: "SBeads Egypt",
   brandNameAr: "إس بيدز إيجيبت",
 
-  /* ⚠️ مهم جدًا قبل ما توري الموقع للعميل:
+  /* مهم جدًا قبل ما توري الموقع للعميل:
      حط رقم الواتساب بتاع البراند هنا بصيغة دولية من غير + أو مسافات.
      مثال: "201012345678"
      الرقم ده اللي بتوصله طلبات المنتجات من زراير الموقع. */
   whatsappNumber: "20XXXXXXXXXX", // TODO: replace with the brand's WhatsApp number
 
+  /* قناة الطلب: "instagram" (الحالي) أو "whatsapp".
+     whatsapp = تظهر زراير واتساب وبتفتح wa.me برسالة جاهزة (محتاج whatsappNumber).
+     instagram = بتفتح رسالة إنستجرام وبتنسخ مسودة الرسالة للكليبورد. */
+  orderChannel: "instagram",
+
   instagram: "https://www.instagram.com/sbead.egy/",
+  instagramDm: "https://ig.me/m/sbead.egy",
+  instagramHandle: "sbead.egy",
   tiktok: "https://www.tiktok.com/@sbeads.egypt",
 
   city: "بورسعيد",

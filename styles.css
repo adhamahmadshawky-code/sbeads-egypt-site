@@ -405,3 +405,45 @@ a { color: inherit; text-decoration: none; }
   .card-foot { flex-direction: column; align-items: stretch; }
   .btn-order { width: 100%; }
 }
+
+/* ===== زرار الطلب بستايل إنستجرام ===== */
+.btn-order, .btn-order-ig {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 4px 0 #8f1468;
+  display: inline-flex; align-items: center; gap: 0.45rem; justify-content: center;
+}
+.btn-order:hover, .btn-order-ig:hover { box-shadow: 0 6px 0 #8f1468; }
+.btn-order:active, .btn-order-ig:active { box-shadow: 0 1px 0 #8f1468; }
+.btn-order .ic { width: 18px; height: 18px; }
+/* واتساب (مخفي حاليًا، يظهر لو orderChannel = "whatsapp") */
+.btn-order-wa { background: #25d366; border-color: #25d366; box-shadow: 0 4px 0 #1da851; }
+.btn-order-wa:hover { box-shadow: 0 6px 0 #1da851; }
+.btn-order-wa:active { box-shadow: 0 1px 0 #1da851; }
+.btn-ig, .btn-social-ig .ic { color: #bc1888; }
+.btn-ig { box-shadow: 0 4px 0 #f1c6e0; }
+[hidden] { display: none !important; }
+
+/* ===== رسم بدل الإيموجي ===== */
+.heart-float svg { width: 1.7rem; height: 1.7rem; display: block; }
+.h1 svg, .h3 svg { fill: var(--pink-300); }
+.h2 svg, .h4 svg { fill: var(--butter); }
+.title-heart svg { width: 0.8em; height: 0.8em; fill: var(--pink-500); display: inline-block; vertical-align: -0.05em; }
+.hero-points li::before {
+  content: ""; display: inline-block; width: 0.5em; height: 0.5em; border-radius: 50%;
+  background: var(--pink-500); margin-inline-end: 0.5em; vertical-align: 0.1em;
+}
+
+/* ===== توست ===== */
+.toast {
+  position: fixed; inset-inline: 1rem; bottom: 1.2rem; margin-inline: auto; max-width: 420px;
+  background: #3b1a2c; color: #fff; padding: 0.85rem 1.1rem; border-radius: 16px;
+  font-weight: 700; text-align: center; font-size: 0.95rem;
+  opacity: 0; transform: translateY(20px); pointer-events: none; transition: 0.3s; z-index: 50;
+}
+.toast.show { opacity: 1; transform: translateY(0); }
+.btn-order { white-space: nowrap; font-size: 0.82rem; padding: 0.55rem 0.9rem; }
+.btn-order .ic { width: 16px; height: 16px; flex: none; }
+.card-foot { flex-direction: column; align-items: stretch; gap: 0.7rem; }
+.btn-order { width: 100%; white-space: normal; }
